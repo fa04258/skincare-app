@@ -1,38 +1,131 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Full page styling */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://png.pngtree.com/background/20210711/original/pngtree-simple-skin-care-cosmetics-promotion-picture-image_1097040.jpg') no-repeat center center fixed;
+  background-size: cover;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+}
+
+/* Container in the middle */
+.container {
+  background: rgba(255, 255, 255, 0.95); /* Slight transparency */
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+/* Title */
+.emoji-title {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  color: #ff69b4;
+  font-weight: bold;
+}
+
+/* Inputs and Buttons */
+input[type="text"],
+input[type="file"],
+select,
+button {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #ff69b4;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #e754a5;
+  transform: scale(1.05);
+}
+
+/* Remedy box */
+.remedy {
+  background-color: #fff0f5;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+  font-weight: 500;
+  font-size: 1em;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+
+/* History list */
+.history {
+  margin-top: 15px;
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: left;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+/* Dark mode */
+.dark {
+  background: rgba(30, 30, 30, 0.95);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.dark .remedy {
+  background-color: #4a2f4b;
+  color: #fff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.dark .history {
+  background-color: #3a1f3a;
+  color: #fff;
 }
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.navbar button {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  background: #e754a5;
+  transform: scale(1.05);
+}
+
