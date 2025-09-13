@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/skincare-app/static/css/main.5ff3a2ee.css",
+    "main.js": "/skincare-app/static/js/main.ce3b06b3.js",
+    "static/js/453.24437b57.chunk.js": "/skincare-app/static/js/453.24437b57.chunk.js",
+    "index.html": "/skincare-app/index.html",
+    "main.5ff3a2ee.css.map": "/skincare-app/static/css/main.5ff3a2ee.css.map",
+    "main.ce3b06b3.js.map": "/skincare-app/static/js/main.ce3b06b3.js.map",
+    "453.24437b57.chunk.js.map": "/skincare-app/static/js/453.24437b57.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5ff3a2ee.css",
+    "static/js/main.ce3b06b3.js"
+  ]
+}
